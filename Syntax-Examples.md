@@ -1,4 +1,4 @@
-Here are some examples of syntax and plugin syntax that can be used``
+Here are some examples of syntax and plugin syntax that can be used
 
 ### GOAT Syntax
 ####Long
@@ -122,7 +122,7 @@ delay=1
 a=bybit-test e=bybit-test s=btcusd b=sell c=position t=market
 delay=1
 a=bybit-test e=bybit-test s=btcusd b=buy q=10 t=market
-delay=1
+delay=2
 a=bybit-test e=bybit-test s=btcusd b=buy c=position sl=-1% t=market
 delay=1
 a=bybit-test e=bybit-test s=btcusd b=sell tp=+50 c=position p=-0.70%```
@@ -133,7 +133,7 @@ delay=1
 a=bybit-test e=bybit-test s=btcusd b=sell c=position t=market
 delay=1
 a=bybit-test e=bybit-test s=btcusd b=buy q=10 t=market
-delay=1
+delay=2
 a=bybit-test e=bybit-test s=btcusd b=buy c=position sl=-1% t=market
 delay=1
 a=bybit-test e=bybit-test s=btcusd b=sell tp=+50 c=position p=-0.70%```
