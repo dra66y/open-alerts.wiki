@@ -1,7 +1,7 @@
 Here are some examples of syntax and plugin syntax that can be used
 
 ### GOAT Syntax
-####Long
+#### Long
 ```exchange = bybit-test
 account = bybit-test
 symbol = btcusd
@@ -35,9 +35,10 @@ quantity = 100%
 limit_price = +20
 side = long
 post_only = true
-reduce_only = true```
+reduce_only = true
+```
 
-####Short
+#### Short
 ```exchange = bybit-test
 account = bybit-test
 symbol = btcusd
@@ -67,9 +68,10 @@ close = position
 order = limit
 quantity = 100%
 limit_price = -20
-side = short"""
+side = short
+```
 
-####Trailing Stop (ByBit)
+#### Trailing Stop (ByBit)
 ```exchange = bybit-test
 account = bybit-test
 symbol = btcusd
@@ -78,9 +80,10 @@ adjust = position
 take_profit = +1.25%
 stop_loss = -150
 trailing_stop = 0.5%
-side = long```
+side = long
+```
 
-####Flag plugin
+#### Flag plugin
 ```exchange = bybit-test
 account = bybit-test
 symbol = btcusd
@@ -88,7 +91,8 @@ symbol = btcusd
 plugin = flags
 action = store
 side = long
-name = 4h-confirmation```
+name = 4h-confirmation
+```
 
 ```exchange = bybit-test
 account = bybit-test
@@ -102,9 +106,10 @@ max_days = 5
 [2]
 order = market
 quantity = 10
-side = buy```
+side = buy
+```
 
-####Profit Trailer Switch Config
+#### Profit Trailer Switch Config
 ```exchange = bybit-test
 account = bybit-test
 symbol = btcusd
@@ -112,11 +117,12 @@ symbol = btcusd
 plugin = switch-pt-config
 pt_config = alert_trailing_short
 pt_license = 12345
-pt_url = http://localhost:8081/pt-bybit-test/settingsapi/config/switch```
+pt_url = http://localhost:8081/settingsapi/config/switch
+```
 
 
-###AutoView Syntax
-####Long
+### AutoView Syntax
+#### Long
 ```a=bybit-test e=bybit-test s=btcusd c=order
 delay=1
 a=bybit-test e=bybit-test s=btcusd b=sell c=position t=market
@@ -125,9 +131,10 @@ a=bybit-test e=bybit-test s=btcusd b=buy q=10 t=market
 delay=2
 a=bybit-test e=bybit-test s=btcusd b=buy c=position sl=-1% t=market
 delay=1
-a=bybit-test e=bybit-test s=btcusd b=sell tp=+50 c=position p=-0.70%```
+a=bybit-test e=bybit-test s=btcusd b=sell tp=+50 c=position p=-0.70%
+```
 
-####Short
+#### Short
 ```a=bybit-test e=bybit-test s=btcusd c=order
 delay=1
 a=bybit-test e=bybit-test s=btcusd b=sell c=position t=market
@@ -136,4 +143,5 @@ a=bybit-test e=bybit-test s=btcusd b=buy q=10 t=market
 delay=2
 a=bybit-test e=bybit-test s=btcusd b=buy c=position sl=-1% t=market
 delay=1
-a=bybit-test e=bybit-test s=btcusd b=sell tp=+50 c=position p=-0.70%```
+a=bybit-test e=bybit-test s=btcusd b=sell tp=+50 c=position p=-0.70%
+```
